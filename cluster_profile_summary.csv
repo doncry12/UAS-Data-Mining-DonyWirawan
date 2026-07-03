@@ -1,0 +1,4 @@
+Cluster,Pclass,Age,FamilySize,Fare,HasCabin,Survived,Sex_dominant,Jumlah_penumpang
+0,1.07,37.16,1.81,84.19,0.89,0.66,male,212
+1,2.93,26.45,1.58,12.27,0.04,0.38,male,76
+2,2.67,27.03,1.98,16.44,0.02,0.29,male,603
